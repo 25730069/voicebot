@@ -1,0 +1,5 @@
+streamlit
+streamlit-audiorecorder
+openai
+gTTS
+audioop-lts; python_version >= "3.13"
